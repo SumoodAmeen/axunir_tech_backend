@@ -1,0 +1,39 @@
+/* Dark theme overrides with higher specificity 
+body.sidebar-mini {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+}
+
+body.sidebar-mini .main-header {
+    background-color: #0d47a1 !important;
+}
+
+body.sidebar-mini .main-sidebar {
+
+}
+
+body.sidebar-mini .content-wrapper {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important;
+}
+
+body.sidebar-mini a {
+    color: #000 !important;
+} */
+
+a {
+    text-decoration: none !important;
+    color: #000 !important;
+}
+
+.login-logo img {
+    max-width: 40px !important;
+    height: auto !important;
+    object-fit: contain;
+}
+
+.brand-link .brand-image {
+    max-height: 40px !important;
+    width: auto !important;
+    object-fit: contain;
+}
