@@ -37,7 +37,7 @@ class AboutusView(APIView):
     permission_classes = [ReadOnlyOrAdmin]
     def get(self, request):
         aboutus = AboutusModel.objects.all()
-        serializer = AboutusSerializer(aboutus, many=True)
+        serializer = AboutusSerializer(aboutus, many=True, context={'request': request})
         return Response(serializer.data)
 
     def post(self, request):
@@ -83,7 +83,7 @@ class ServiceCardView(APIView):
     permission_classes = [ReadOnlyOrAdmin]
     def get(self, request):
         servicecard = ServiceCardModel.objects.all()
-        serializer = ServiceCardSerializer(servicecard, many=True)
+        serializer = ServiceCardSerializer(servicecard, many=True, context={'request': request})
         return Response(serializer.data)
 
     def post(self, request):
@@ -129,7 +129,7 @@ class WorksCardView(APIView):
     permission_classes = [ReadOnlyOrAdmin]
     def get(self, request):
         workscard = WorksCardModel.objects.all()
-        serializer = WorksCardSerializer(workscard, many=True)
+        serializer = WorksCardSerializer(workscard, many=True, context={'request': request})
         return Response(serializer.data)
 
     def post(self, request):
@@ -175,7 +175,7 @@ class ProductCardView(APIView):
     permission_classes = [ReadOnlyOrAdmin]
     def get(self, request):
         productcard = ProductCardModel.objects.all()
-        serializer = ProductCardSerializer(productcard, many=True)
+        serializer = ProductCardSerializer(productcard, many=True, context={'request': request})
         return Response(serializer.data)
 
     def post(self, request):
@@ -332,7 +332,7 @@ class CareerCardView(APIView):
 class CareersFormView(APIView):
     def get(self, request):
         careersform = CareersFormModel.objects.all()
-        serializer = CareersFormSerializer(careersform, many=True)
+        serializer = CareersFormSerializer(careersform, many=True, context={'request': request})
         return Response(serializer.data)
 
     def post(self, request):
